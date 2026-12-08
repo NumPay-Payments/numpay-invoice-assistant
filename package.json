@@ -1,0 +1,15 @@
+{
+  "name": "numpay-invoice-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn invoice text into a payment-request draft. Review the extracted fields before sharing.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test"
+  }
+}
