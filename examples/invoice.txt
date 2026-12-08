@@ -1,0 +1,5 @@
+Invoice: INV-1042
+Bill to: alex@example.com
+Total: 245.75 USDC
+Due: 2027-01-15
+Description: Product design sprint
